@@ -1,14 +1,14 @@
 # ❄️ Hyprland Configuration
 
-A modular, performance-oriented Hyprland setup tailored for Arch Linux. This configuration uses an **Atom One Dark** aesthetic and is optimized for both productivity and aesthetics.
+A modular, performance-oriented Hyprland setup for **Fedora** (Hyprland **0.55+**, using the built-in **Lua** config). This configuration uses an **Atom One Dark** aesthetic and is optimized for both productivity and aesthetics.
 
 ## 🚀 Quick Start
 
 ### 1. Install Dependencies
-Ensure you have the following packages installed on your Arch system:
+Ensure you have the following packages installed on your Fedora system:
 
 **Core:**
-- `hyprland`: The compositor
+- `hyprland`: The compositor (includes the Lua config engine, 0.55+)
 - `waybar`: Highly customizable status bar
 - `hyprpaper`: Fast wallpaper utility
 - `hyprlock`: Modern screen locker
@@ -25,6 +25,8 @@ Ensure you have the following packages installed on your Arch system:
 - `slurp`: Select a region in a Wayland compositor
 - `imagemagick`: Image manipulation (required by scripts)
 
+> Note: there is no separate `hyprland-lua` package — Lua config support is built into `hyprland` 0.55+.
+
 ### 2. Deployment
 1. Clone this repository: `git clone https://github.com/your-repo/dotfiles.git`
 2. Symlink the configuration: `ln -s ~/dotfiles/hyprland/.config/hypr ~/.config/hypr`
@@ -36,7 +38,7 @@ The default mod key is `SUPER` (Windows key).
 | Keybind | Action |
 | :--- | :--- |
 | `SUPER + Return` | Open Terminal (Alacritty) |
-| `SUPER + D` | Application Launcher (Wofi) |
+| `SUPER + D` | Application Launcher (Ulauncher) |
 | `SUPER + Q` | Kill Active Window |
 | `SUPER + V` | Toggle Floating |
 | `SUPER + SHIFT + V` | Clipboard History |
@@ -52,5 +54,8 @@ The default mod key is `SUPER` (Windows key).
 
 ## 🛠️ Customization
 - **Wallpapers:** Change images in `~/dotfiles/backgrounds/` and update `hyprpaper.conf`.
-- **Monitors:** Edit `modules/monitor.conf` to match your hardware layout.
-- **Rules:** Window rules can be adjusted in `modules/windowrules.conf`.
+- **Monitors:** Edit `modules/monitor.lua` to match your hardware layout.
+- **Rules:** Window rules can be adjusted in `modules/windowrules.lua`.
+
+## 📁 Layout
+The main config is `hyprland.lua`, which `require`s the modules in `modules/*.lua`. Auxiliary configs (`hypridle.conf`, `hyprlock.conf`, `hyprpaper.conf`, `hyprsunset.conf`, `xdph.conf`) remain in hyprlang (`.conf`) format.

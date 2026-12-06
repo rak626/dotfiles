@@ -12,16 +12,16 @@
   "proxy": "",
   "icon_theme": "Zed (Default)",
   "markdown_preview": {
-    "font_family": "Annotation Mono",
-    "code_font_family": "Annotation Mono"
+    "font_family": "JetBrains Mono",
+    "code_font_family": "JetBrains Mono"
   },
   "text_rendering_mode": "subpixel",
   "agent_buffer_font_size": 14.0,
   "ui_font_weight": 400.0,
   "cli_default_open_behavior": "existing_window",
   "autosave": "on_window_change",
-  "buffer_font_family": "Annotation Mono",
-  "ui_font_family": "Annotation Mono",
+  "buffer_font_family": "JetBrains Mono",
+  "ui_font_family": "JetBrains Mono",
   "mouse_wheel_zoom": true,
   "terminal": {
     "font_family": "Annotation Mono"
@@ -49,6 +49,6 @@
   },
   "base_keymap": "JetBrains",
   "ui_font_size": 14.0,
-  "buffer_font_size": 14.0,
+  "buffer_font_size": 15.0,
   "theme": "One Dark",
 }

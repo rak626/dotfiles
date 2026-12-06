@@ -1,25 +1,20 @@
 [font]
-size = 14
-# offset = { x = 0, y = 3 }
+size = 16
+offset = { x = 0, y = 0 }
 
 
 [font.normal]
-# family = "IosevkaRakesh Nerd Font"
-family = "Annotation Mono"
+family = "JetBrains Mono"
 style = "Regular"
 
 [font.bold]
-# family = "IosevkaRakesh Nerd Font"
-family = "Annotation Mono"
+family = "JetBrains Mono"
 style = "Regular"
 
 [font.italic]
-# family = "IosevkaRakesh Nerd Font"
-family = "Annotation Mono"
-# family = "Source Code Pro"
+family = "JetBrains Mono"
 style = "Regular"
 
 [font.bold_italic]
-# family = "IosevkaRakesh Nerd Font"
-family = "Annotation Mono"
+family = "JetBrains Mono"
 style = "Regular"
